@@ -102,6 +102,7 @@
           id: bird.id,
           commonName: bird.common_name,
           scientificName: bird.scientific_name,
+          heardOnly: observation.heard_only === true,
           subspecies: observation.subspecies || null
         });
       });
@@ -137,6 +138,14 @@
       item.appendChild(link);
       item.appendChild(document.createTextNode(" — "));
       item.appendChild(scientificName);
+
+      if (bird.heardOnly) {
+        const note = document.createElement("span");
+        note.className = "bird-tag";
+        note.textContent = "heard only";
+        item.appendChild(document.createTextNode(" "));
+        item.appendChild(note);
+      }
 
       if (bird.subspecies) {
         const subspecies = document.createElement("small");

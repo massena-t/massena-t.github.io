@@ -15,6 +15,9 @@
         {% for observation in bird.observations %}
           <li>
             <span class="bird-location">{{ observation.location }}</span>
+            {% if observation.heard_only %}
+              <span class="bird-tag">heard only</span>
+            {% endif %}
             {% if observation.subspecies %}
               <span class="bird-subspecies">
                 &mdash; <strong>ssp. {{ observation.subspecies.name }}</strong>,

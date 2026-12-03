@@ -562,6 +562,27 @@
       longitude: 2.366
       coordinate_accuracy: "local"
 
+- id: eurasian-crag-martin
+  common_name: "Eurasian Crag Martin"
+  scientific_name: "Ptyonoprogne rupestris"
+  observations:
+    - location: "Nice, France"
+      country: "France"
+      latitude: 43.7102
+      longitude: 7.2620
+      coordinate_accuracy: "city"
+
+- id: eurasian-eagle-owl
+  common_name: "Eurasian Eagle Owl"
+  scientific_name: "Bubo bubo"
+  observations:
+    - location: "Nice, France"
+      country: "France"
+      latitude: 43.7102
+      longitude: 7.2620
+      coordinate_accuracy: "city"
+      heard_only: true
+
 - id: eurasian-hobby
   common_name: "Eurasian Hobby"
   scientific_name: "Falco subbuteo"
@@ -601,6 +622,16 @@
       latitude: 48.701
       longitude: 2.134
       coordinate_accuracy: "city"
+
+- id: eurasian-siskin
+  common_name: "Eurasian Siskin"
+  scientific_name: "Spinus spinus"
+  observations:
+    - location: "Vert-le-Petit, France"
+      country: "France"
+      latitude: 48.551
+      longitude: 2.366
+      coordinate_accuracy: "local"
 
 - id: eurasian-sparrowhawk
   common_name: "Eurasian Sparrowhawk"
@@ -1259,6 +1290,16 @@
       latitude: 41.676
       longitude: 8.904
       coordinate_accuracy: "city"
+
+- id: redwing
+  common_name: "Redwing"
+  scientific_name: "Turdus iliacus"
+  observations:
+    - location: "Vert-le-Petit, France"
+      country: "France"
+      latitude: 48.551
+      longitude: 2.366
+      coordinate_accuracy: "local"
 
 - id: reunion-stonechat
   common_name: "Réunion Stonechat"
